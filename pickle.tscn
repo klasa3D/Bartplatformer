@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dmh4hq1r2rxb"]
+
+[ext_resource type="Script" uid="uid://4xs3twa5bim7" path="res://scripts/pickle.gd" id="1_23gxt"]
+[ext_resource type="Texture2D" uid="uid://8jjfhdnxfx4a" path="res://pickle.jpg" id="1_q1y45"]
+[ext_resource type="PackedScene" uid="uid://cecmnovkn0o3d" path="res://death.tscn" id="2_23gxt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hfvo1"]
+size = Vector2(103, 330)
+
+[node name="pickle" type="Node2D" unique_id=1982401617]
+script = ExtResource("1_23gxt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=679423955]
+scale = Vector2(0.33, 0.33)
+texture = ExtResource("1_q1y45")
+
+[node name="death" parent="." unique_id=270601140 instance=ExtResource("2_23gxt")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="death" unique_id=1475263719]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_hfvo1")
+
+[node name="raycastright" type="RayCast2D" parent="." unique_id=1431096358]
+position = Vector2(0, 156)
+target_position = Vector2(59, 0)
+
+[node name="raycastleft" type="RayCast2D" parent="." unique_id=698512408]
+position = Vector2(0, 156)
+target_position = Vector2(-58, 0)
