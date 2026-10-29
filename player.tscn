@@ -156,15 +156,15 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7ahtn")
 }, {
-"duration": 1.0,
+"duration": 0.01,
 "texture": SubResource("AtlasTexture_7lmhl")
 }, {
-"duration": 1.0,
+"duration": 1000.0,
 "texture": SubResource("AtlasTexture_dx0e4")
 }],
 "loop": 1,
 "name": &"die",
-"speed": 5.0
+"speed": 25.0
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=265669907]
@@ -180,3 +180,4 @@ shape = SubResource("RectangleShape2D_vhgu4")
 position = Vector2(11, -123)
 sprite_frames = SubResource("SpriteFrames_vhgu4")
 animation = &"bart"
+frame_progress = 0.6743538
